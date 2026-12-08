@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#100d19"><meta name="description" content="VELORA AI — Tu universo de personajes e historias.">
+<link rel="manifest" href="manifest.json"><link rel="stylesheet" href="styles.css">
+<title>VELORA AI</title>
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark">V</div><div><b>VELORA</b><small>YOUR WORLD, YOUR STORY</small></div></div>
+    <button class="nav active" data-view="discover">✦ <span>Descubrir</span></button>
+    <button class="nav" data-view="chats">▤ <span>Mis conversaciones</span></button>
+    <button class="nav" data-view="create">＋ <span>Crear personaje</span></button>
+    <div class="side-bottom"><span class="dot"></span> Prototipo local <small>Los datos se guardan en este dispositivo</small></div>
+  </aside>
+  <main>
+    <header><button id="menuBtn" class="icon-btn">☰</button><div class="mobile-brand">✦ VELORA</div><button id="newBtn" class="primary small">＋ Crear</button></header>
+    <section id="discover" class="view">
+      <div class="hero"><div class="eyebrow">TU UNIVERSO COMIENZA AQUÍ</div><h1>Historias que<br><em>cobran vida.</em></h1><p>Conoce personajes, crea tus propios mundos y deja que cada conversación escriba una historia diferente.</p><button class="primary" id="heroCreate">＋ Crear personaje</button><div class="orb"></div></div>
+      <div class="section-head"><div><span class="eyebrow">EMPIEZA A EXPLORAR</span><h2>Personajes destacados</h2></div></div>
+      <div id="characterGrid" class="character-grid"></div>
+    </section>
+    <section id="chats" class="view hidden"><div class="section-head"><div><span class="eyebrow">TU HISTORIAL</span><h2>Mis conversaciones</h2></div></div><div id="chatList" class="chat-list"></div></section>
+    <section id="create" class="view hidden">
+      <div class="section-head"><div><span class="eyebrow">DA VIDA A TU IDEA</span><h2>Crear personaje</h2><p class="muted">Define quién es y cómo se comporta.</p></div></div>
+      <form id="createForm" class="form-card">
+        <label>Nombre<input id="charName" maxlength="32" placeholder="Ej. Luna" required></label>
+        <label>Descripción breve<input id="charTagline" maxlength="80" placeholder="Una viajera de mundos olvidados"></label>
+        <label>Personalidad<textarea id="charPersonality" rows="3" placeholder="Curiosa, ingeniosa, amable..." required></textarea></label>
+        <label>Historia<textarea id="charBackstory" rows="4" placeholder="¿Cuál es su pasado? ¿Qué desea?"></textarea></label>
+        <label>Estilo de conversación<select id="charStyle"><option>Natural y cercano</option><option>Romántico</option><option>Misterioso</option><option>Aventurero</option><option>Divertido</option></select></label>
+        <button class="primary" type="submit">Guardar personaje</button>
+      </form>
+    </section>
+    <section id="chat" class="view hidden chat-view">
+      <div class="chat-top"><button id="backBtn" class="icon-btn">←</button><div id="chatAvatar" class="avatar">✦</div><div><b id="chatName">Personaje</b><small id="chatSubtitle">Conversación</small></div></div>
+      <div id="messages" class="messages"></div>
+      <form id="messageForm" class="composer"><input id="messageInput" placeholder="Escribe un mensaje..." autocomplete="off"><button class="send" aria-label="Enviar">➤</button></form>
+      <p class="demo-note">Modo de demostración: las respuestas son simuladas. La conexión a un modelo de IA se añadirá en una siguiente etapa.</p>
+    </section>
+    <footer>VELORA AI <span>•</span> Hecho para imaginar</footer>
+  </main>
+</div>
+<script src="app.js"></script>
+</body></html>
