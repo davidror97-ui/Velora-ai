@@ -1,1 +1,16 @@
-{"name":"VELORA AI","short_name":"VELORA","start_url":"./index.html","display":"standalone","background_color":"#100d19","theme_color":"#100d19","description":"Tu universo de personajes e historias.","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
+{
+  "name": "VELORA AI",
+  "short_name": "VELORA",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#100c18",
+  "theme_color": "#171024",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,21 +1,20 @@
-# VELORA AI — prototipo inicial
+# VELORA AI — versión 2 (prototipo)
 
-Este paquete contiene la primera interfaz instalable tipo PWA de VELORA AI.
+## Incluye
+- 18 personajes precargados y categorías: Romance, Amistad, Fantasía, Aventura, Misterio, Ciencia ficción, Vida diaria y TABOOS.
+- Creación de personajes propios.
+- Historial separado por personaje y guardado local en el dispositivo mediante localStorage.
+- Diseño adaptable e instalable como PWA en Android.
+- Funciona sin anuncios y no requiere pago.
 
-## Qué funciona en este prototipo
-- Interfaz adaptable a teléfonos Android.
-- Navegación entre descubrir, conversaciones y crear personaje.
-- Crear personajes y guardar sus perfiles en el almacenamiento local del navegador.
-- Conversación de demostración y almacenamiento local del historial.
-- Manifest y service worker para instalación como aplicación web progresiva.
+## Importante
+Esta versión sigue siendo un prototipo: las respuestas son simuladas, no un modelo de IA. La memoria guarda el historial por personaje en el mismo navegador/dispositivo, pero todavía no extrae recuerdos semánticos ni sincroniza entre dispositivos. Las imágenes de personajes y la generación de imágenes aún no están conectadas.
 
-## Qué todavía NO está implementado
-- No hay conexión real a un modelo de inteligencia artificial: las respuestas del chat son simuladas.
-- No hay generación real de imágenes.
-- No hay sincronización entre dispositivos ni memoria semántica avanzada.
-- No es un APK nativo; es una PWA que se puede instalar desde el navegador una vez publicada con HTTPS.
+TABOOS es una categoría de ficción para personajes adultos y situaciones consensuadas entre adultos. No permite contenido sexual con menores.
 
-## Publicar desde el teléfono
-Puedes subir los archivos de esta carpeta a un repositorio GitHub y activar GitHub Pages desde Settings > Pages, seleccionando Deploy from a branch y la rama principal con carpeta /(root). Abre la URL HTTPS que GitHub Pages te proporcione en Chrome Android y usa el menú ⋮ > Añadir a pantalla de inicio / Instalar aplicación.
-
-La integración de IA local y de proveedores externos se debe añadir en una fase posterior. No introduzcas claves privadas de API en archivos públicos ni en el código del navegador.
+## Actualizar GitHub Pages desde Android
+1. Descarga y extrae el ZIP.
+2. Entra al repositorio de GitHub y abre la carpeta principal.
+3. Sube los archivos extraídos, reemplazando los archivos con el mismo nombre.
+4. Confirma los cambios (Commit changes).
+5. Abre la página y actualízala. Si ves la versión anterior, cierra la app y vuelve a abrirla o borra la caché del sitio en Chrome.
